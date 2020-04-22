@@ -19,7 +19,7 @@ FYI if you don't have `riscv64-unknown-linux-gnu-gcc` version 7.x, just left RIS
 
 I met 5 issues during building, here is the solution:
 
-### 1. [GDB] doesn't compile with Python 3.7+
+### 1. [GDB] doesn't compile with Python >= 3.7
 https://github.com/riscv/riscv-tools/issues/248
 
 https://sourceware.org/bugzilla/show_bug.cgi?id=23252
@@ -159,3 +159,5 @@ index 1cf861417c..f2b15fe2f1 100644
  +LINK = $(CC_FOR_BUILD) $(AM_CFLAGS) $(CFLAGS_FOR_BUILD) $(AM_LDFLAGS) $(LDFLAGS_FOR_BUILD) -o $@
  +
 ```
+
+hope it helps
