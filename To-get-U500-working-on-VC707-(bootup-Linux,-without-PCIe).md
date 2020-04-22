@@ -10,7 +10,7 @@ $ cd freedom-u-sdk
 $ git checkout linux_u500vc707devkit_config
 $ git submodule update --init --recursive
 $ make BOARD=vc707devkit_nopci -j `nproc`
-$ sudo make DISK=/dev/sd_card_location  vc707-sd-write
+$ make DISK=/dev/sd_card_location  vc707-sd-write
 ```
 
 My kernel is compiled from ver `db8c803`.
@@ -133,9 +133,9 @@ At `freedom-u-sdk/`, run:
 $ wget https://git.busybox.net/buildroot/snapshot/buildroot-373ac58b82d2430b745e90c7c8b39e319949882a.tar.gz
 $ tar xzf buildroot-373ac58b82d2430b745e90c7c8b39e319949882a.tar.gz
 # apply patch for m4
-cp -frv buildroot-373ac58b82d2430b745e90c7c8b39e319949882a/package/m4/* buildroot/package/m4/
+$ cp -frv buildroot-373ac58b82d2430b745e90c7c8b39e319949882a/package/m4/* buildroot/package/m4/
 # apply patch for bison
-cp -frv buildroot-373ac58b82d2430b745e90c7c8b39e319949882a/package/bison/* buildroot/package/bison/
+$ cp -frv buildroot-373ac58b82d2430b745e90c7c8b39e319949882a/package/bison/* buildroot/package/bison/
 ```
 
 ### 5. [buildroot-libtirpc] cannot find header rpc/types.h, etc.
@@ -159,4 +159,3 @@ index 1cf861417c..f2b15fe2f1 100644
  +LINK = $(CC_FOR_BUILD) $(AM_CFLAGS) $(CFLAGS_FOR_BUILD) $(AM_LDFLAGS) $(LDFLAGS_FOR_BUILD) -o $@
  +
 ```
-
