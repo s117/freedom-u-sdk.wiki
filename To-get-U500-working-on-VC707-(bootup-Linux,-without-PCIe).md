@@ -1,4 +1,4 @@
-Thanks to **mcd500**, he removed the requirement for PCIe and patched the Linux source accordingly.
+Thanks to **mcd500**, the requirement for PCIe is removed.
 
 To build the bitstream, follow the guide that doesn't require the PCI Express Gen1/2/3 FMC Module at https://github.com/sifive/freedom/tree/master (my bitstream is synthesized from ver `943ab4a` with Vivado 2016.4 @ 5.4.33-3-MANJARO)
 
