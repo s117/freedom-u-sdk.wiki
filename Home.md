@@ -1,1 +1,1 @@
-Welcome to the freedom-u-sdk wiki!
+See https://github.com/s117/freedom-u-sdk/wiki/To-get-U500-working-on-VC707-(bootup-Linux,-without-PCIe)
